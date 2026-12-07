@@ -1,0 +1,17 @@
+{
+  "domain": "exemple-lab.fr",
+  "collected_at": "2026-12-07T09:00:00+00:00",
+  "subdomains_crt": [
+    "exemple-lab.fr",
+    "mail.exemple-lab.fr",
+    "staging-test.exemple-lab.fr",
+    "www.exemple-lab.fr"
+  ],
+  "dns": {
+    "A": ["203.0.113.10"],
+    "MX": ["10 mail.exemple-lab.fr."],
+    "TXT": ["\"v=spf1 mx -all\""],
+    "DMARC": ["\"v=DMARC1; p=none; rua=mailto:sec@exemple-lab.fr\""],
+    "CAA": ["0 issue \"letsencrypt.org\""]
+  }
+}
